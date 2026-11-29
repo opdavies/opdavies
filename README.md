@@ -17,6 +17,7 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 
 <!-- Start latest blog posts -->
 
+- [Using DuckDuckGo without AI features](https://www.oliverdavies.uk/blog/using-duckduckgo-without-ai-features) - 28th November 2026
 - [Creating a personal stats page](https://www.oliverdavies.uk/blog/creating-personal-stats-page) - 27th November 2026
 - [Speaking about jj tomorrow at TechMids Conf](https://www.oliverdavies.uk/blog/speaking-about-jj-tomorrow-techmids-conf) - 26th November 2026
 - [Sculpin 4 discussion and pair programming with Kevin Boyd (@beryllium)](https://www.oliverdavies.uk/blog/sculpin-4-discussion-pair-programming-kevin-boyd-beryllium) - 22nd November 2026
@@ -26,7 +27,6 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 - [Creating an ad-hoc sculpin4 dev shell with Nix](https://www.oliverdavies.uk/blog/creating-ad-hoc-sculpin4-dev-shell-nix) - 14th November 2026
 - [Streaming on Sculpin later today](https://www.oliverdavies.uk/blog/streaming-sculpin-later-today) - 14th November 2026
 - [Speaking about Sculpin at PHP Maven](https://www.oliverdavies.uk/blog/speaking-about-sculpin-php-maven) - 7th November 2026
-- [Adding related posts to oliverdavies.uk](https://www.oliverdavies.uk/blog/adding-related-posts) - 31st October 2026
 
 <!-- End latest blog posts -->
 
