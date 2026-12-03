@@ -17,6 +17,8 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 
 <!-- Start latest blog posts -->
 
+- [Creating UUIDs on the command line](https://www.oliverdavies.uk/blog/creating-uuids-command-line) - 3rd December 2026
+- [Nix: Introducing pkgs.sculpinTools](https://www.oliverdavies.uk/blog/introducing-pkgs-sculpintools-nix) - 2nd December 2026
 - [Using DuckDuckGo without AI features](https://www.oliverdavies.uk/blog/using-duckduckgo-without-ai-features) - 28th November 2026
 - [Creating a personal stats page](https://www.oliverdavies.uk/blog/creating-personal-stats-page) - 27th November 2026
 - [Speaking about jj tomorrow at TechMids Conf](https://www.oliverdavies.uk/blog/speaking-about-jj-tomorrow-techmids-conf) - 26th November 2026
@@ -25,8 +27,6 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 - [TODO Add sculpin.withBundles() to nixpkgs](https://www.oliverdavies.uk/blog/todo-add-sculpin-with-bundles-nixpkgs) - 14th November 2026
 - [Sculpin PR 553 repro notes](https://www.oliverdavies.uk/blog/sculpin-pr-553-repro-notes) - 14th November 2026
 - [Creating an ad-hoc sculpin4 dev shell with Nix](https://www.oliverdavies.uk/blog/creating-ad-hoc-sculpin4-dev-shell-nix) - 14th November 2026
-- [Streaming on Sculpin later today](https://www.oliverdavies.uk/blog/streaming-sculpin-later-today) - 14th November 2026
-- [Speaking about Sculpin at PHP Maven](https://www.oliverdavies.uk/blog/speaking-about-sculpin-php-maven) - 7th November 2026
 
 <!-- End latest blog posts -->
 
