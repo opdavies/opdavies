@@ -17,6 +17,7 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 
 <!-- Start latest blog posts -->
 
+- [Speaking about Nix at DevOps Maven](https://www.oliverdavies.uk/blog/speaking-about-nix-devops-maven) - 15th December 2026
 - [Creating UUIDs on the command line](https://www.oliverdavies.uk/blog/creating-uuids-command-line) - 3rd December 2026
 - [Nix: Introducing pkgs.sculpinTools](https://www.oliverdavies.uk/blog/introducing-pkgs-sculpintools-nix) - 2nd December 2026
 - [Using DuckDuckGo without AI features](https://www.oliverdavies.uk/blog/using-duckduckgo-without-ai-features) - 28th November 2026
@@ -26,7 +27,6 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 - [Discussing Sculpin on the PHP Alive and Kicking podcast](https://www.oliverdavies.uk/blog/discussing-sculpin-php-alive-kicking-podcast) - 21st November 2026
 - [TODO Add sculpin.withBundles() to nixpkgs](https://www.oliverdavies.uk/blog/todo-add-sculpin-with-bundles-nixpkgs) - 14th November 2026
 - [Sculpin PR 553 repro notes](https://www.oliverdavies.uk/blog/sculpin-pr-553-repro-notes) - 14th November 2026
-- [Creating an ad-hoc sculpin4 dev shell with Nix](https://www.oliverdavies.uk/blog/creating-ad-hoc-sculpin4-dev-shell-nix) - 14th November 2026
 
 <!-- End latest blog posts -->
 
