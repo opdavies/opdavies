@@ -17,6 +17,7 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 
 <!-- Start latest blog posts -->
 
+- [Enabling Sculpin bundles per environment](https://www.oliverdavies.uk/blog/2026-12-18-enabling-sculpin-bundles-environment) - 18th December 2026
 - [jj is great for stacked diffs and PRs](https://www.oliverdavies.uk/blog/2026-12-17-jj-great-stacked-diffs-prs) - 17th December 2026
 - [Speaking about Nix at DevOps Maven](https://www.oliverdavies.uk/blog/2026-12-15-speaking-about-nix-devops-maven) - 15th December 2026
 - [Creating UUIDs on the command line](https://www.oliverdavies.uk/blog/2026-12-03-creating-uuids-command-line) - 3rd December 2026
@@ -26,7 +27,6 @@ I write and contribute to open-source code, including Drupal core, Sculpin and N
 - [Speaking about jj tomorrow at TechMids Conf](https://www.oliverdavies.uk/blog/2026-11-26-speaking-about-jj-tomorrow-techmids-conf) - 26th November 2026
 - [Sculpin 4 discussion and pair programming with Kevin Boyd (@beryllium)](https://www.oliverdavies.uk/blog/2026-11-22-sculpin-4-discussion-pair-programming-kevin-boyd-beryllium) - 22nd November 2026
 - [Discussing Sculpin on the PHP Alive and Kicking podcast](https://www.oliverdavies.uk/blog/2026-11-21-discussing-sculpin-php-alive-kicking-podcast) - 21st November 2026
-- [TODO Add sculpin.withBundles() to nixpkgs](https://www.oliverdavies.uk/blog/2026-11-14-todo-add-sculpin-with-bundles-nixpkgs) - 14th November 2026
 
 <!-- End latest blog posts -->
 
