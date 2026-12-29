@@ -6,7 +6,7 @@
     let
       pkg = pkgs.buildGoModule {
         meta = {
-          description = "Update the generated sections of README.md from oliverdavies.uk";
+          description = "Update the generated sections of README.org from oliverdavies.uk";
           mainProgram = "update-readme";
         };
 
@@ -18,7 +18,7 @@
     in
     {
       apps.update-readme = {
-        meta.description = "Update the generated sections of README.md from oliverdavies.uk";
+        meta.description = "Update the generated sections of README.org from oliverdavies.uk";
         program = lib.getExe pkg;
       };
 

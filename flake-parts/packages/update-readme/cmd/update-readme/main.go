@@ -1,4 +1,4 @@
-// Command update-readme refreshes the generated sections of README.md from
+// Command update-readme refreshes the generated sections of README.org from
 // oliverdavies.uk.
 //
 // That site is the canonical source. This repository holds no copy of the
@@ -18,7 +18,7 @@ import (
 )
 
 const (
-	readmeFile     = "README.md"
+	readmeFile     = "README.org"
 	defaultBaseURL = "https://www.oliverdavies.uk"
 	userAgent      = "opdavies-update-readme (+https://github.com/opdavies/opdavies)"
 
@@ -90,7 +90,7 @@ func run() error {
 	}
 
 	if content == string(readme) {
-		fmt.Println("README.md is already up to date.")
+		fmt.Println("README.org is already up to date.")
 
 		return nil
 	}
@@ -99,7 +99,7 @@ func run() error {
 		return fmt.Errorf("writing %s: %w", readmeFile, err)
 	}
 
-	fmt.Println("README.md updated.")
+	fmt.Println("README.org updated.")
 
 	return nil
 }
@@ -161,7 +161,7 @@ func latestBlogPosts() (string, error) {
 			return "", fmt.Errorf("parsing date for %q: %w", item.Title, err)
 		}
 
-		lines = append(lines, fmt.Sprintf("- [%s](%s) - %s", item.Title, item.URL, formatDate(date)))
+		lines = append(lines, fmt.Sprintf("- [[%s][%s]] - %s", item.URL, item.Title, formatDate(date)))
 	}
 
 	return strings.Join(lines, "\n"), nil
@@ -203,13 +203,13 @@ func latestTestimonials() (string, error) {
 	var sections []string
 
 	for _, item := range items {
-		heading := "### " + item.Name
+		heading := "*** " + item.Name
 
 		if item.Description != "" {
 			heading += " - " + item.Description
 		}
 
-		sections = append(sections, heading+"\n\n"+markdownFromHTML(item.Content))
+		sections = append(sections, heading+"\n\n"+orgFromHTML(item.Content))
 	}
 
 	return strings.Join(sections, "\n\n"), nil
@@ -222,11 +222,11 @@ var (
 	blankLinePattern = regexp.MustCompile(`\n{3,}`)
 )
 
-// markdownFromHTML turns the rendered HTML back into the Markdown a README
-// wants. The input is Sculpin's output from Markdown, so it is paragraphs and
-// the occasional link rather than arbitrary HTML.
-func markdownFromHTML(in string) string {
-	out := linkPattern.ReplaceAllString(in, "[$2]($1)")
+// orgFromHTML turns the rendered HTML back into the Org a README wants. The
+// input is Sculpin's output from Markdown, so it is paragraphs and the
+// occasional link rather than arbitrary HTML.
+func orgFromHTML(in string) string {
+	out := linkPattern.ReplaceAllString(in, "[[$1][$2]]")
 	out = paragraphPattern.ReplaceAllString(out, "\n\n")
 	out = tagPattern.ReplaceAllString(out, "")
 	out = html.UnescapeString(out)
@@ -236,8 +236,8 @@ func markdownFromHTML(in string) string {
 }
 
 func replaceSection(content, name, body string) (string, error) {
-	start := fmt.Sprintf("<!-- Start %s -->", name)
-	end := fmt.Sprintf("<!-- End %s -->", name)
+	start := fmt.Sprintf("# Start %s", name)
+	end := fmt.Sprintf("# End %s", name)
 
 	startIdx := strings.Index(content, start)
 	endIdx := strings.Index(content, end)
