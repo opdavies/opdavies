@@ -1,3 +1,5 @@
+#+OPTIONS: toc:nil
+
 * opdavies
 
 I'm Oliver, a Software Developer and Consultant with 19 years of experience.
