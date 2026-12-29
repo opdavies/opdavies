@@ -8,10 +8,10 @@
     inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; } {
       imports = [
-        ./flake-parts/dev-shell.nix
-        ./flake-parts/formatter.nix
-        ./flake-parts/packages
-        ./flake-parts/systems.nix
+        ./nix/dev-shell.nix
+        ./nix/formatter.nix
+        ./nix/packages
+        ./nix/systems.nix
       ];
     };
 }
