@@ -6,7 +6,8 @@ I'm an Acquia Triple Certified Drupal Expert who has worked on Drupal.org for th
 
 I regularly [[https://www.oliverdavies.uk/presentations][present talks and workshops]] at user groups and conferences.
 
-I write and contribute to open source code, including Drupal core. You can see my projects and contributions on my [[https://www.drupal.org/u/opdavies][Drupal.org]] and [[https://www.github.com/opdavies][GitHub]] profiles, and [[https://code.oliverdavies.uk][my personal Git server]].
+I write and contribute to open source code, including Drupal core.
+You can see my projects and contributions on my [[https://www.drupal.org/u/opdavies][Drupal.org]] and [[https://www.github.com/opdavies][GitHub]] profiles, and [[https://code.oliverdavies.uk][my personal Git server]].
 
 ** Table of Contents
 
@@ -17,16 +18,16 @@ I write and contribute to open source code, including Drupal core. You can see m
 
 # Start latest blog posts
 
-- [[https://www.oliverdavies.uk/blog/git-better][Git, but better]] - 16th August 2026
-- [[https://www.oliverdavies.uk/blog/more-monorepos][More monorepos]] - 15th August 2026
-- [[https://www.oliverdavies.uk/blog/i-monorepos][I like monorepos]] - 14th August 2026
-- [[https://www.oliverdavies.uk/blog/removing-vim-dadbod][Removing vim-dadbod from Neovim]] - 4th August 2026
-- [[https://www.oliverdavies.uk/blog/ignored-directory-in-every-repo][An .ignored directory in every repository]] - 3rd August 2026
-- [[https://www.oliverdavies.uk/blog/using-sculpin-live-server-together][Using Sculpin and live-server together]] - 1st August 2026
-- [[https://www.oliverdavies.uk/blog/configuring-blue-green-deployments][Configuring blue/green deployments for this website]] - 31st July 2026
-- [[https://www.oliverdavies.uk/blog/announcing-sculpin-table-contents-bundle][Announcing the Sculpin Table of Contents Bundle]] - 28th July 2026
-- [[https://www.oliverdavies.uk/blog/sculpin-returns][Sculpin returns]] - 27th July 2026
-- [[https://www.oliverdavies.uk/blog/creating-reusable-sculpin-bundles][Creating reusable Sculpin bundles]] - 27th July 2026
+- [[https://www.oliverdavies.uk/blog/2026-12-22-consider-using-monorepo][Consider using a monorepo]] - 22nd December 2026
+- [[https://www.oliverdavies.uk/blog/2026-12-18-enabling-sculpin-bundles-environment][Enabling Sculpin bundles per environment]] - 18th December 2026
+- [[https://www.oliverdavies.uk/blog/2026-12-17-jj-great-stacked-diffs-prs][jj is great for stacked diffs and PRs]] - 17th December 2026
+- [[https://www.oliverdavies.uk/blog/2026-12-15-speaking-about-nix-devops-maven][Speaking about Nix at DevOps Maven]] - 15th December 2026
+- [[https://www.oliverdavies.uk/blog/2026-12-03-creating-uuids-command-line][Creating UUIDs on the command line]] - 3rd December 2026
+- [[https://www.oliverdavies.uk/blog/2026-12-02-introducing-pkgs-sculpintools-nix][Nix: Introducing pkgs.sculpinTools]] - 2nd December 2026
+- [[https://www.oliverdavies.uk/blog/2026-11-28-using-duckduckgo-without-ai-features][Using DuckDuckGo without AI features]] - 28th November 2026
+- [[https://www.oliverdavies.uk/blog/2026-11-27-creating-personal-stats-page][Creating a personal stats page]] - 27th November 2026
+- [[https://www.oliverdavies.uk/blog/2026-11-26-speaking-about-jj-tomorrow-techmids-conf][Speaking about jj tomorrow at TechMids Conf]] - 26th November 2026
+- [[https://www.oliverdavies.uk/blog/2026-11-22-sculpin-4-discussion-pair-programming-kevin-boyd-beryllium][Sculpin 4 discussion and pair programming with Kevin Boyd (@beryllium)]] - 22nd November 2026
 
 # End latest blog posts
 
