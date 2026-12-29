@@ -10,8 +10,8 @@ I write and contribute to open source code, including Drupal core. You can see m
 
 ** Table of Contents
 
-- [[#latest-blog-posts][Latest Blog Posts]]
-- [[#featured-testimonials][Featured Testimonials]]
+- [[*Latest Blog Posts][Latest Blog Posts]]
+- [[*Featured Testimonials][Featured Testimonials]]
 
 ** Latest Blog Posts
 
