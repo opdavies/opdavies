@@ -9,7 +9,7 @@ I'm an Acquia Triple Certified Drupal Expert who has worked on Drupal.org for th
 I regularly [[https://www.oliverdavies.uk/presentations][present talks and workshops]] at user groups and conferences.
 
 I write and contribute to open source code, including Drupal core.
-You can see my projects and contributions on my [[https://www.drupal.org/u/opdavies][Drupal.org]], [[https://www.github.com/opdavies][GitHub]] [[https://codeberg.org/opdavies][Codeberg]] profiles, and [[https://code.oliverdavies.uk][my personal Git server]].
+You can see my projects and contributions on my [[https://www.drupal.org/u/opdavies][Drupal.org]], [[https://www.github.com/opdavies][GitHub]] and [[https://codeberg.org/opdavies][Codeberg]] profiles, and [[https://code.oliverdavies.uk][my personal Git server]].
 
 ** Latest Blog Posts
 
