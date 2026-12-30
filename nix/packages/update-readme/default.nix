@@ -8,7 +8,7 @@
     in
     {
       apps.update-readme = {
-        meta.description = "Update the generated sections of README.md from the Sculpin-rendered README";
+        meta.description = "Update the generated sections of README.org from the Sculpin-rendered README";
         program = lib.getExe pkg;
       };
 
