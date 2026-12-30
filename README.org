@@ -1,6 +1,6 @@
 #+OPTIONS: toc:nil
 
-<!-- This file is auto generated from www.oliverdavies.uk -->
+# This file is auto generated from www.oliverdavies.uk
 
 * opdavies
 
